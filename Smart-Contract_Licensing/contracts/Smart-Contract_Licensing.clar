@@ -238,7 +238,6 @@
     (ok new-license-id)
   )
 )
-
 ;; Check if license is still active based on manual validation
 (define-public (validate-license (license-id uint))
   (let
