@@ -387,7 +387,6 @@
     (ok true)
   )
 )
-
 ;; Update license pricing (only IP owner)
 (define-public (update-ip-pricing
   (ip-id uint)
