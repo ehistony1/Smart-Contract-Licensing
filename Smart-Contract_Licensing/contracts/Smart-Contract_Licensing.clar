@@ -318,7 +318,6 @@
     (ok true)
   )
 )
-
 ;; Manually expire license (can be called by licensee or IP owner)
 (define-public (expire-license (license-id uint))
   (let
