@@ -56,7 +56,6 @@
     last-payment-timestamp: uint
   }
 )
-
 ;; User IP ownership tracking
 (define-map user-ips
   { owner: principal, ip-id: uint }
