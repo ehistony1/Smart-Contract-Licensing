@@ -77,7 +77,6 @@
     is-active: bool
   }
 )
-
 ;; Timestamp tracking for contract operations
 (define-map operation-timestamps
   { operation-id: uint }
