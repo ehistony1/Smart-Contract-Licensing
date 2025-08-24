@@ -101,7 +101,6 @@
 (define-private (calculate-end-timestamp (start-timestamp uint) (duration-days uint))
   (+ start-timestamp (* duration-days u86400)) ;; 86400 seconds in a day
 )
-
 ;; Register new IP asset
 (define-public (register-ip
   (title (string-ascii 100))
