@@ -341,7 +341,6 @@
     (ok true)
   )
 )
-
 ;; Deactivate IP (only owner)
 (define-public (deactivate-ip (ip-id uint))
   (let
