@@ -161,7 +161,6 @@
     (ok new-ip-id)
   )
 )
-
 ;; Purchase license for IP
 (define-public (purchase-license
   (ip-id uint)
