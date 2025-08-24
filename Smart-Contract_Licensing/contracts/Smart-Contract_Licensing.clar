@@ -425,7 +425,6 @@
 (define-read-only (get-license (license-id uint))
   (map-get? licenses { license-id: license-id })
 )
-
 ;; Get IP revenue stats
 (define-read-only (get-ip-revenue (ip-id uint))
   (map-get? ip-revenues { ip-id: ip-id })
