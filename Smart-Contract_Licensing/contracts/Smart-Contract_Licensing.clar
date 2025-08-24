@@ -47,7 +47,6 @@
     terms: (string-ascii 200)
   }
 )
-
 ;; Revenue tracking
 (define-map ip-revenues
   { ip-id: uint }
