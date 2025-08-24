@@ -470,7 +470,6 @@
     ERR_NOT_FOUND
   )
 )
-
 ;; Get current contract timestamp
 (define-read-only (get-current-timestamp)
   (var-get current-timestamp)
