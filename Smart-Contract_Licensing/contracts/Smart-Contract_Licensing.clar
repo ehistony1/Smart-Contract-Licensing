@@ -265,7 +265,6 @@
     false
   )
 )
-
 ;; Renew existing license
 (define-public (renew-license 
   (license-id uint)
